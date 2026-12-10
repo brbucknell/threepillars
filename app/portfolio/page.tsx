@@ -124,7 +124,7 @@ export default function PortfolioPage() {
       </section>
 
       <footer className="mx-auto flex max-w-7xl justify-between border-t border-black/15 px-8 py-8 text-xs opacity-60">
-        <span>© {new Date().getFullYear()} Bryan Johnson</span>
+       <span>© 2026 Bryan Bucknell </span>
         <span>Personal Portfolio</span>
       </footer>
     </main>
