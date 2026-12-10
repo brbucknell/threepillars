@@ -8,7 +8,7 @@ const projects = [
     id: 1,
     title: "Network Monitoring",
     category: "Network Analysis",
-    image: /project1.jpg",
+    image: "/project1.jpg",
   },
   {
     id: 2,
