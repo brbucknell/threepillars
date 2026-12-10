@@ -6,8 +6,8 @@ import { useState } from "react";
 const projects = [
   {
     id: 1,
-    title: "Nettwork Monitoring",
-    category: "Network Analysis,
+    title: "Network Monitoring",
+    category: "Network Analysis",
     image: "public/project1.jpg",
   },
   {
